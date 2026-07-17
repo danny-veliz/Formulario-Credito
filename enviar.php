@@ -34,11 +34,12 @@ require "PHPMailer/src/SMTP.php";
    1) CONFIGURACIÓN  —  ajusta ÚNICAMENTE estos valores
    ═════════════════════════════════════════════════════════════════════════ */
 
-// --- Cuenta del servidor Zimbra que ENVÍA los correos ---
-$SMTP_HOST = "181.198.70.65";                             // servidor Zimbra
+// --- Cuenta de Gmail que ENVÍA los correos (para el test público en Render) ---
+// En Render se usa Gmail porque el servidor Zimbra no acepta conexiones externas.
+$SMTP_HOST = "smtp.gmail.com";                            // SMTP de Gmail
 $SMTP_PORT = 587;                                          // STARTTLS
-$SMTP_USER = "notificaciones@cooplosandeslatinos.fin.ec"; // remitente (cuenta institucional)
-$SMTP_PASS = "NOt1f1c@c10n3s2021";                        // contraseña de la cuenta
+$SMTP_USER = "dannyveliz012@gmail.com";                   // cuenta de Gmail (remitente)
+$SMTP_PASS = "zzjdtltcjnrxzuwi";                          // App Password (NO la contraseña normal)
 
 // --- Destinatario INTERNO de las solicitudes (personal de la Cooperativa) ---
 $DEST_INTERNO        = "dveliz@cooplosandeslatinos.fin.ec";
@@ -237,6 +238,7 @@ $mail->Username   = $SMTP_USER;
 $mail->Password   = $SMTP_PASS;
 $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
 $mail->SMTPDebug  = $SMTP_DEBUG ? SMTP::DEBUG_SERVER : SMTP::DEBUG_OFF;
+$mail->Timeout    = 20;   // segundos: evita que se quede colgado si el servidor no responde
 // Conexión por IP: el certificado no coincide con la dirección -> relajar verificación
 $mail->SMTPOptions = [
     'ssl' => [
