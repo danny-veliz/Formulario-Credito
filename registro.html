@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contáctenos</title>
+    <meta name="keywords" content="crédito facil,credito facil,crédito inmediato,credito inmediato,crédito Ecuador,credito Ecuador,crédito facil,credito facil,solicitud crédito,solicitud credito,préstamo dinero,prestamo dinero,préstamo facil,prestamo facil,préstamo facil sin garante,prestamo facil sin garante,préstamo inmediato,prestamo inmediato,crédito ecuador,solicitud préstamo,solicitud prestamo">
+    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Cookie">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Condensed:300">
+  	<link rel="stylesheet" href="assets/css/bootstrap-datetimepicker.css" />
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script>
+    function miFuncion() {
+        document.getElementById("login").disabled = true;
+        
+        document.getElementById("user_form").submit();
+    	}
+    </script>
+
+</head>
+
+<body>
+<!--
+    <div class="container-fluid header">
+        <div class="row">
+            <div class="col-md-6"><img class="img-responsive show" width="550px" src="assets/img/logo_new.png"></div>
+            <div class="col-md-6">
+                <h1 class="text-center text-success headerT">Contáctenos </h1><h4 class="text-center">043707020 -  0979767111</h4></div>
+        </div>
+    </div>-->
+    <div><img class="img-responsive show"  src="assets/img/banner_new.png"></div>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-12"></div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12">
+                <form action="enviar.php" method="post" class="bootstrap-form-with-validation" name="user_form" id="user_form">
+                    <h2 class="text-center">SOLICITA TU CRÉDITO</h2><br>
+                    <div class="row">
+                    	<div class="col-md-3">
+                    		<div class="form-group has-feedback">
+                    			<label class="control-label" for="nombre">Es socio :</label>
+								  <div class="radio">
+									<label class="radio-inline">
+									  <input type="radio" name="optionsRadios" id="optionsRadios1" value="SI"> SI
+									</label>
+									<label class="radio-inline">
+									  <input type="radio" name="optionsRadios" id="optionsRadios2" value="NO" checked> NO
+									</label>
+								  </div>
+							</div>
+                    	</div>
+                    </div>    
+                    <div class="row">
+                    	<div class="col-md-3">
+                    		<div class="form-group has-feedback">
+								<label for="interes"><strong>Interesado en  : </strong></label>
+								<select required class="form-control input-md" id="interes" name="interes">
+									<!-- <option value="I" selected>Inversión a Plazo Fijo</option> -->
+									<option value="Micro Crédito">Micro Crédito</option>
+									<option value="Crédito de Consumo">Crédito de Consumo</option>
+									<option value="Crédito Mi Iglesia">Crédito Mi Iglesia</option>
+								</select>
+                    		</div>
+                    	</div>
+                    	<div class="col-md-3">
+                    		<div class="form-group has-feedback">
+								<label class="control-label" for="destino">Destino de fondos :</label>
+								<input class="form-control input-md" type="text" name="destino" required="" title="Sólo puede ingresar números" id="destino"><i class="glyphicon glyphicon-list form-control-feedback" aria-hidden="true"></i>
+                   			</div>
+                    	</div>
+                    	<div class="col-md-3">
+                    		<div class="form-group has-feedback">
+								<label class="control-label" for="monto">Monto :</label>
+								<input class="form-control input-md" type="text" name="monto" required="" title="Sólo puede ingresar números" maxlength="10" inputmode="numeric" id="monto"><i class="glyphicon glyphicon-usd form-control-feedback" aria-hidden="true"></i>
+                   			</div>
+                    	</div>
+
+
+			<div class="col-md-3">
+                    		<div class="form-group has-feedback">
+								<label for="agencia"><strong>Agencia mas cercana: </strong></label>
+								<select required class="form-control input-md" id="agencia" name="agencia">
+									<!-- <option value="I" selected>InversiÃ³n a Plazo Fijo</option> -->
+									<option value="Matriz">Matriz (Av. Quito y Sucre)</option>
+									<option value="Norte">Norte (Plaza TÃ­a / Bastion Popular)</option>
+									<option value="Durán">DurÃ¡n (Av. Nicolas Lapentti)</option>
+								</select>
+                    		</div>
+                    	</div>
+
+
+			
+
+
+                    </div>
+                    <div class="row">
+                    	<div class="col-md-4">
+                    		<div class="form-group has-feedback">
+                        		<label class="control-label" for="apellido">Apellido :</label>
+                        		<input class="form-control input-md" type="text" name="apellido" required="" id="apellido"><i class="glyphicon glyphicon-user form-control-feedback" aria-hidden="true"></i>
+                        	</div>
+                    	</div>
+                    	<div class="col-md-4">
+                    		<div class="form-group has-feedback">
+                        		<label class="control-label" for="nombre">Nombre :</label>
+                        		<input class="form-control input-md" type="text" name="nombre" required="" id="nombre"><i class="glyphicon glyphicon-user form-control-feedback" aria-hidden="true"></i>
+                        	</div>
+                    	</div>
+                    	<div class="col-md-4">
+                    		<div class="form-group has-feedback">
+								<label class="control-label" for="cedula">Cédula :</label>
+								<input class="form-control input-md" type="text" name="cedula" required="" title="Sólo puede ingresar números" maxlength="10" inputmode="numeric" id="cedula"><i class="glyphicon glyphicon-credit-card form-control-feedback" aria-hidden="true"></i>
+                   			</div>
+                    	</div>
+                    </div>
+                     <div class="row">
+                    	<div class="col-md-4">
+                    		<div class="form-group has-feedback">
+                        		<label class="control-label" for="fecnac">Fecha de Nacimiento :</label>
+                        		<input class="form-control input-md" type="text" name="fecnac" required="" id="fecnac"><i class="glyphicon glyphicon-calendar form-control-feedback" aria-hidden="true"></i>
+                        	</div>
+                    	</div>
+                    	<div class="col-md-4">
+                    		<div class="form-group has-feedback">
+								<label class="control-label" for="email">Email :</label>
+								<input class="form-control input-md" type="email" name="email" required="" inputmode="email" id="email"><i class="glyphicon glyphicon-envelope form-control-feedback" aria-hidden="true"></i>
+                   			</div>
+                    	</div>
+                    	<div class="col-md-4">
+                    		<div class="form-group has-feedback">
+								<label class="control-label" for="telefono">Teléfono :</label>
+								<input class="form-control input-md" type="tel" name="telefono" required="" title="Sólo puede ingresar números" inputmode="tel"><i class="glyphicon glyphicon-earphone form-control-feedback" aria-hidden="true"></i>
+                   			</div>
+                    	</div>
+                    </div>
+                    <div class="row">
+                    	<div class="col-md-4">
+                    		<div class="form-group has-feedback">
+                        		<label class="control-label" for="pais">País :</label>
+                        		<input class="form-control input-md" type="text" name="pais" required="" id="pais"  value="Ecuador"><i class="glyphicon glyphicon-globe form-control-feedback" aria-hidden="true"></i>
+                        	</div>
+                    	</div>
+                    	<div class="col-md-4">
+                    		<div class="form-group has-feedback">
+								<label class="control-label" for="provincia">Provincia :</label>
+								<input class="form-control input-md" type="text" name="provincia" required="" value=""  id="provincia"><i class="glyphicon glyphicon-screenshot form-control-feedback" aria-hidden="true"></i>
+                   			</div>
+                    	</div>
+                    	<div class="col-md-4">
+                    		<div class="form-group has-feedback">
+								<label class="control-label" for="ciudad">Ciudad :</label>
+								<input class="form-control input-md" type="text" name="ciudad" required="" title="Sólo puede ingresar letras"><i class="glyphicon glyphicon-map-marker form-control-feedback" aria-hidden="true"></i>
+                   			</div>
+                    	</div>
+                    </div>
+                    <div class="row">
+                    	<div class="col-md-4">
+                    		<div class="form-group has-feedback">
+                        		<label class="control-label" for="direccion">Dirección :</label>
+                        		<input class="form-control input-md" type="text" name="direccion" required="" id="direccion"><i class="glyphicon glyphicon-map-marker form-control-feedback" aria-hidden="true"></i>
+                        	</div>
+                    	</div>
+                    	<div class="col-md-4">
+                    		<div class="form-group has-feedback">
+								<label class="control-label" for="actividad">Actividad Laboral :</label>
+								<!--<input class="form-control input-md" type="text" name="actividad" required="" id="actividad"><i class="glyphicon glyphicon-lock form-control-feedback" aria-hidden="true"></i>-->
+								<select required class="form-control input-md" id="actividad" name="actividad">																
+									<option value="Dependiente">Dependiente</option>
+									<option value="Independiente">Independiente</option>
+									<option value="Jubilado">Jubilado</option>
+									<option value="Militar">Militar</option>
+									<option value="Policia">Policia</option>																		
+								</select>
+
+                   			</div>
+                    	</div>
+                    	<div class="col-md-4">
+                    		<div class="form-group has-feedback">
+								<label class="control-label" for="negocio">Nombre de negocio o empresa en donde trabajas :</label>
+								<input class="form-control input-md" type="text" name="negocio" required="" title="Sólo puede ingresar letras"><i class="glyphicon glyphicon-home form-control-feedback" aria-hidden="true"></i>
+                   			</div>
+                    	</div>
+                    </div>
+                    <div class="row">
+                    	<div class="col-md-4">
+                    		<div class="form-group has-feedback">
+                        		<label class="control-label" for="direccion2">Dirección del negocio o empresa :</label>
+                        		<input class="form-control input-md" type="text" name="direccion2" required="" id="direccion2"><i class="glyphicon glyphicon-map-marker form-control-feedback" aria-hidden="true"></i>
+                        	</div>
+                    	</div>
+
+
+
+
+
+                    	<div class="col-md-4">
+                    		<div class="form-group has-feedback">
+								<label class="control-label" for="tiempo">Tiempo del negocio o tiempo laboral :</label>
+								<!--<input class="form-control input-md" type="text" name="tiempo" required="" id="tiempo" placeholder="en años"><i class="glyphicon glyphicon-time form-control-feedback" aria-hidden="true"></i>-->
+								<select required class="form-control input-md" id="tiempo" name="tiempo">								
+									<option value="0">Menos de 1 a&ntilde;o</option>
+									<option value="1">1</option>
+									<option value="2">2</option>
+									<option value="3">3</option>
+									<option value="4">4</option>
+									<option value="5">5</option>
+								        <option value="Entre 6 y 10">De 6 a 10 a&ntilde;os</option>
+									<option value="Mas de 11">Mas de 11 a&ntilde;os</option>
+									
+								</select>
+
+
+                   			</div>
+                    	</div>
+                    	<div class="col-md-4">
+                    		<div class="form-group has-feedback">
+								<label class="control-label" for="ingresos">Ingresos aproximados :</label>
+								<input class="form-control input-md" type="text" name="ingresos" required="" title="Sólo puede ingresar números"><i class="glyphicon glyphicon-usd form-control-feedback" aria-hidden="true"></i>
+                   			</div>
+                    	</div>
+                    </div>
+                    
+                    <div class="form-group has-error"></div>
+                    <div class="form-group has-warning">
+                        <label class="control-label">AUTORIZACIÓN PARA VERIFICACIÓN Y USO DE DATOS</label>
+                        <p class="form-static-control text-justify">Declaro y me responsabilizo que toda la información en esta solicitud es correcta. Así mismo, expresamente autorizo que se obtenga de cualquier fuente deinformación referencias relativas a mi comportamiento crediticio, manejo de
+                            mi(s) tarjeta(s) de crédito, etc., y ,en general al cumplimiento de mis obligaciones,así como confiero mi autorización expresa para obtener, procesar, reportar y suministrar cualquier información de carácter crediticio, financiero
+                            y comercial acualquier central de información debidamente constituida. Adicionalmente autorizo que se proporcione y obtenga cualquier información de carácter crediticio,financiero y comercial que requiera un tercero interesado
+                            en adquirir cartera respecto a la cual sea (mos) obligados principales o garantes. Los valores que estoy(amos) solicitando sean financiados, van a tener un destino lícito y no serán utilizados en ninguna actividad que esté
+                            relacionada con el cultivo, producción,transporte, tráfico, etc., de estupefacientes o sustancias psicotrópicas.Autorizo a ustedes y a las autoridades competentes para que se realice la verificación de esta información (Circular
+                            SB-91-336). Declaro(amos) bajo juramento quelos fondos utilizados para pagar la obligación crediticia tienen origen licito, no provienen ni provendrán de ninguna actividad prohibida por la ley, ni son frutodel tráfico de sustancias
+                            estupefacientes y psicotrópicas, ni de ninguna actividad relacionada con el lavado de activos. En consecuencia asumimos cualquier tipode responsabilidad civil y penal por la veracidad de esta declaración.&nbsp;</p>
+                    </div>
+                    <div class="form-group has-success">
+                        <div class="checkbox">
+                            <label class="control-label" for="autorizacion">
+                                <input type="checkbox" name="autorizacion" required="">Acepto la verificación y uso de datos</label>
+                        </div>
+                    </div>
+                    <!-- reCAPTCHA quitado en este deploy de PRUEBA (dominio de Render no registrado). En producción va activo. -->
+<br/>
+                    <div class="form-group has-warning">
+                        <input  type="hidden" value="S" name="tipoform"   maxlength="10" id="tipoform"/>
+                        
+			<input class="btn btn-primary" id="login" name="login" type="submit" value="ENVIAR" onclick="try{ if(!isValidCI(document.getElementById('cedula').value)){ return false; } }catch(e){}; return true;">
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+  	<script src="assets/js/jquery.min.js"></script>
+  	<script type="text/javascript" src="assets/bootstrap/js/moment.js"></script>
+    <script src="assets/bootstrap/js/bootstrap.min.js"></script>
+    <script src="assets/bootstrap/js/collapse.js"></script>
+    <script src="assets/bootstrap/js/transition.js"></script>
+    <script type="text/javascript" src="assets/bootstrap/js/datetimepicker-es.js"></script>
+  	<script type="text/javascript" src="assets/bootstrap/js/bootstrap-datetimepicker.js"></script>
+    <script src="assets/js/calculos3.js"></script>
+    <!-- <script src="https://www.google.com/recaptcha/api.js"></script> reCAPTCHA quitado en prueba -->
+</body>
+
+</html>

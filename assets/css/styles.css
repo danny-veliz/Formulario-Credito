@@ -1,0 +1,39 @@
+body{
+  color:#5a5a5a;
+  background-color:#fafafa;
+}
+
+a{
+  color:#27cda5;
+}
+
+.header{
+  border-bottom-width: 3px;
+  border-bottom-style: solid;
+  border-bottom-color: #1c6a24;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+}
+
+.headerT{
+  font-family:'Roboto Condensed';
+  font-weight:bold;
+}
+
+div.calcular, div.imprimir{
+  text-align:center;
+}
+
+section#tablaresumen, section#tablaresumencred, section#tablaamortizacion{
+  display:none;
+}
+
+tfoot.bold{
+  font-weight:bold;
+}
+
+footer{
+  margin-bottom:0;
+  background-color:#ccc;
+}
+
